@@ -1,4 +1,4 @@
-namespace core;
+namespace verify_invariant_core;
 
 import std;
 

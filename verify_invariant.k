@@ -1,7 +1,7 @@
 namespace verify_invariant;
 
 import std;
-import .internal.core;
+import .internal.verify_invariant_core;
 
 struct Monitor {
     lo:             i64  = 0,
@@ -32,7 +32,7 @@ fn observe_state(mon: Monitor&, val: i64) -> ObserveOut {
     if mon.violated {
         return ObserveOut { ok: false, rc: 2, step: mon.first_bad_step };
     }
-    if !core::within(val, mon.lo, mon.hi) {
+    if !verify_invariant_core::within(val, mon.lo, mon.hi) {
         mon.violated = true;
         mon.first_bad_step = mon.steps;
         return ObserveOut { ok: false, rc: 2, step: mon.steps };
