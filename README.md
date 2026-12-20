@@ -1,6 +1,6 @@
 # k-verify-invariant
 
-K0864 · 不变量监视 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0864 · 不变量监视 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 运行态不变量监视器，逐观测步检查值域区间 [lo, hi] 与单调性，首次违背立即锁存违背步号并维持失败态。
 
@@ -11,7 +11,7 @@ K0864 · 不变量监视 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import verify_invariant;`：
 
 ```sh
-k add kense-labs/k-verify-invariant --version "^0.1.0"
+k add kense-labs/k-verify-invariant --version "^0.1.1"
 k lock
 k audit
 ```
