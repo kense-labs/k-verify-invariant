@@ -1,0 +1,8 @@
+{
+  "scope": "运行态不变量监视器，逐观测步检查值域区间 [lo, hi] 与单调性，首次违背立即锁存违背步号并维持失败态。",
+  "domain": "初始锁存态、观测值与区间约束共 36 组监视转换。",
+  "mutant": [
+    "    if mon.violated {",
+    "    if false && mon.violated {"
+  ]
+}
