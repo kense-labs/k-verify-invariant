@@ -17,14 +17,14 @@ struct ObserveOut {
     step: i64  = 0,
 }
 
-fn invariant_diagnostic(rc: i64) -> const u8[:] {
+inline fn invariant_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_invariant_bounds"; }
     if rc == 2 { return "invariant_violated"; }
     return "unknown_error";
 }
 
-fn observe_state(mon: Monitor&, val: i64) -> ObserveOut {
+inline fn observe_state(mon: Monitor&, val: i64) -> ObserveOut {
     if mon.lo > mon.hi || mon.steps < 0 {
         return ObserveOut { ok: false, rc: 1, step: mon.steps };
     }
